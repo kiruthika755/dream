@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "gallery-drawing-1",
+      "description": "An abstract, colorful representation of a dream about flying through clouds.",
+      "imageUrl": "https://images.unsplash.com/photo-1736888323484-8b653c68a3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMGNvbG9yZnVsfGVufDB8fHx8MTc1ODgyMDI0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract colorful"
+    },
+    {
+      "id": "gallery-comic-1",
+      "description": "A comic strip about a whimsical adventure in a forest of giant mushrooms.",
+      "imageUrl": "https://images.unsplash.com/photo-1625043094257-b6c1b573210f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYW50YXN5JTIwY29taWN8ZW58MHx8fHwxNzU4ODgzNDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy comic"
+    },
+    {
+      "id": "gallery-drawing-2",
+      "description": "A surreal digital painting of a cityscape melting into an ocean.",
+      "imageUrl": "https://images.unsplash.com/photo-1755963969542-532056290459?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdXJyZWFsJTIwY2l0eXNjYXBlfGVufDB8fHx8MTc1ODc3MTY2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surreal cityscape"
+    },
+    {
+      "id": "gallery-comic-2",
+      "description": "A funny comic about talking animals having a tea party on the moon.",
+      "imageUrl": "https://images.unsplash.com/photo-1714250175930-b125907e44e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbmltYWwlMjBjb21pY3xlbnwwfHx8fDE3NTg4ODM0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animal comic"
+    },
+    {
+      "id": "gallery-drawing-3",
+      "description": "A beautiful artwork showing a person walking on a path made of stars.",
+      "imageUrl": "https://images.unsplash.com/photo-1690476072829-89d745667529?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdGFycnklMjBwYXRofGVufDB8fHx8MTc1ODg4MzQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "starry path"
+    },
+    {
+      "id": "gallery-comic-3",
+      "description": "A comic strip depicting a race between a snail and a rocket ship.",
+      "imageUrl": "https://images.unsplash.com/photo-1660453163245-45f7950bcef2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyYWNlJTIwY29taWN8ZW58MHx8fHwxNzU4ODgzNDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "race comic"
+    }
+  ]
 }
